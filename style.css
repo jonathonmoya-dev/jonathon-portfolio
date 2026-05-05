@@ -170,3 +170,30 @@ h2 {
         transform: translateY(0);
     }
 }
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+.logo:hover {
+    color: #3b82f6;
+}
+nav a:hover {
+    color: #3b82f6;
+}
+.projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+    margin-top: 40px;
+}
+
+.project-card {
+    background-color: #1e293b;
+    padding: 25px;
+    width: calc((100% - 40px) / 3);
+    border-radius: 10px;
+    text-align: left;
+}
